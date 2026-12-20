@@ -1,0 +1,42 @@
+name: Refresh Open Aggregate Datasets
+
+on:
+  schedule:
+    # Weekly refresh every Sunday at 10:00 UTC
+    - cron: '0 10 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch live zero-PII aggregate CSV and JSON datasets
+        run: |
+          mkdir -p data
+          curl -fsSL https://www.predator.app/data/us-states-registry-summary.csv -o data/us-states-registry-summary.csv
+          curl -fsSL https://www.predator.app/data/us-top-250-cities-density.csv -o data/us-top-250-cities-density.csv
+          curl -fsSL https://www.predator.app/data/us-official-registries-catalog.csv -o data/us-official-registries-catalog.csv
+          curl -fsSL https://www.predator.app/data/datapackage.json -o datapackage.json
+
+          # Sanity-check non-empty aggregate row counts
+          test "$(wc -l < data/us-states-registry-summary.csv)" -ge 52
+          test "$(wc -l < data/us-top-250-cities-density.csv)" -ge 100
+          test "$(wc -l < data/us-official-registries-catalog.csv)" -ge 150
+
+      - name: Commit updated aggregate snapshot
+        run: |
+          git config user.name "Predator Data Bot"
+          git config user.email "legal@predator.app"
+          git add data/ datapackage.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          DATE_UTC=$(date -u +%Y-%m-%d)
+          git commit -m "chore(data): refresh weekly zero-PII aggregate snapshot (${DATE_UTC})"
+          git push

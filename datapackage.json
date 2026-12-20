@@ -1,0 +1,66 @@
+{
+  "profile": "tabular-data-package",
+  "name": "us-sex-offender-registry-stats",
+  "title": "U.S. Public Sex Offender Registry Aggregate Statistics (Predator)",
+  "description": "Strictly zero-PII aggregate statistical datasets compiled from official U.S. state, District of Columbia, territorial, and federally recognized tribal public sex offender registries. Contains aggregate counts, per-capita rates, field-completeness transparency scores, and official agency URLs only. Never contains individual names, photos, or residential addresses.",
+  "homepage": "https://www.predator.app/stats",
+  "methodology": "https://www.predator.app/methodology",
+  "sourcesDirectory": "https://www.predator.app/sources",
+  "repository": "https://github.com/PredatorApp/us-sex-offender-registry-stats",
+  "publisher": {
+    "name": "Prince Technologies LLC",
+    "brand": "Predator",
+    "url": "https://www.predator.app/",
+    "contact": "contact@predator.app"
+  },
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "nonFcraNotice": "Published strictly for informational and public-safety research purposes. Predator and Prince Technologies LLC are not a Consumer Reporting Agency under the Fair Credit Reporting Act (FCRA).",
+  "generatedAt": "2026-12-20T06:14:28.106Z",
+  "snapshot": {
+    "totalActiveRecords": 783234,
+    "us51ActiveRecords": 777967,
+    "usCensusPopulation2024": 340110988,
+    "nationalPer100k": 228.7,
+    "catalogJurisdictions": 156,
+    "activeSourcesCount": 183,
+    "topDensityCitiesCount": 250
+  },
+  "resources": [
+    {
+      "name": "us-states-registry-summary",
+      "title": "U.S. State Sex Offender Registry Summary (50 States + D.C.)",
+      "description": "Zero-PII aggregate counts, per-capita rates, transparency scores, field completeness percentages, and 30-day movement metrics across all 50 U.S. states and Washington, D.C.",
+      "path": "https://www.predator.app/data/us-states-registry-summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 51
+    },
+    {
+      "name": "us-top-250-cities-density",
+      "title": "Top 250 U.S. Cities by Sex Offender Density (Population >= 10,000)",
+      "description": "Zero-PII aggregate ranking of the top 250 U.S. cities (2024 Census population >= 10,000) by registered sex offenders per 10,000 residents.",
+      "path": "https://www.predator.app/data/us-top-250-cities-density.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 250
+    },
+    {
+      "name": "us-official-registries-catalog",
+      "title": "Official U.S. Sex Offender Registry Portals Catalog (156 Sources)",
+      "description": "Directory of official U.S. state, District of Columbia, territorial, and federally recognized tribal public sex offender registry URLs, sync cadences, and aggregate totals.",
+      "path": "https://www.predator.app/data/us-official-registries-catalog.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "rowCount": 156
+    }
+  ]
+}

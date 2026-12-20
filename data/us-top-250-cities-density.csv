@@ -1,0 +1,251 @@
+rank,city,state_code,county,population_2024,active_records,mapped_records,per_10k,predator_city_url
+1,Milton,FL,Santa Rosa County,11182,230,222,205.69,https://www.predator.app/offenders/florida/milton
+2,Milledgeville,GA,Baldwin County,16664,285,271,171.03,https://www.predator.app/offenders/georgia/milledgeville
+3,Granbury,TX,Hood County,12934,216,212,167.00,https://www.predator.app/offenders/texas/granbury
+4,Humble,TX,Harris County,16561,268,267,161.83,https://www.predator.app/offenders/texas/humble
+5,Wasilla,AK,Matanuska-Susitna Borough,10318,151,148,146.35,https://www.predator.app/offenders/alaska/wasilla
+6,Lexington,NC,Davidson County,19904,290,270,145.70,https://www.predator.app/offenders/north-carolina/lexington
+7,Decatur,GA,DeKalb County,24482,342,325,139.69,https://www.predator.app/offenders/georgia/decatur
+8,Pensacola,FL,Escambia County,53898,720,704,133.59,https://www.predator.app/offenders/florida/pensacola
+9,Lake City,FL,Columbia County,12783,159,145,124.38,https://www.predator.app/offenders/florida/lake-city
+10,Covington,GA,Newton County,15302,184,172,120.25,https://www.predator.app/offenders/georgia/covington
+11,Cumming,GA,Forsyth County,10175,119,118,116.95,https://www.predator.app/offenders/georgia/cumming
+12,Oroville,CA,Butte County,19712,230,201,116.68,https://www.predator.app/offenders/california/oroville
+13,Harrisburg,PA,Dauphin County,50649,581,548,114.71,https://www.predator.app/offenders/pennsylvania/harrisburg
+14,Richmond,TX,Fort Bend County,13305,148,146,111.24,https://www.predator.app/offenders/texas/richmond
+15,Middleburg,FL,Clay County,13008,142,138,109.16,https://www.predator.app/offenders/florida/middleburg
+16,Shelby,NC,Cleveland County,22778,246,234,108.00,https://www.predator.app/offenders/north-carolina/shelby
+17,Martinsburg,WV,Berkeley County,19047,203,184,106.58,https://www.predator.app/offenders/west-virginia/martinsburg
+18,Poplar Bluff,MO,Butler County,16177,172,172,106.32,https://www.predator.app/offenders/missouri/poplar-bluff
+19,Gaffney,SC,Cherokee County,12546,132,123,105.21,https://www.predator.app/offenders/south-carolina/gaffney
+20,Farmington,MO,St. Francois County,19165,199,196,103.84,https://www.predator.app/offenders/missouri/farmington
+21,Hudson,FL,Pasco County,12158,126,123,103.64,https://www.predator.app/offenders/florida/hudson
+22,Orangeburg,SC,Orangeburg County,13378,138,129,103.15,https://www.predator.app/offenders/south-carolina/orangeburg
+23,Spartanburg,SC,Spartanburg County,39606,397,357,100.24,https://www.predator.app/offenders/south-carolina/spartanburg
+24,Orange,TX,Orange County,19275,193,185,100.13,https://www.predator.app/offenders/texas/orange
+25,Crossville,TN,Cumberland County,12785,127,124,99.34,https://www.predator.app/offenders/tennessee/crossville
+26,Brunswick,GA,Glynn County,15520,154,143,99.23,https://www.predator.app/offenders/georgia/brunswick
+27,Cocoa,FL,Brevard County,19909,197,192,98.95,https://www.predator.app/offenders/florida/cocoa
+28,Jesup,GA,Wayne County,10235,100,92,97.70,https://www.predator.app/offenders/georgia/jesup
+29,Robstown,TX,Nueces County,10383,101,99,97.27,https://www.predator.app/offenders/texas/robstown
+30,Riverdale,GA,Clayton County,14586,141,136,96.67,https://www.predator.app/offenders/georgia/riverdale
+31,Waycross,GA,Ware County,13671,130,120,95.09,https://www.predator.app/offenders/georgia/waycross
+32,Fredericksburg,VA,Fredericksburg city,29992,285,280,95.03,https://www.predator.app/offenders/virginia/fredericksburg
+33,Anderson,SC,Anderson County,30937,293,267,94.71,https://www.predator.app/offenders/south-carolina/anderson
+34,College Park,GA,Fulton County,13953,131,126,93.89,https://www.predator.app/offenders/georgia/college-park
+35,Florence,AZ,Pinal County,24891,231,195,92.80,https://www.predator.app/offenders/arizona/florence
+36,Katy,TX,Harris County,27741,254,250,91.56,https://www.predator.app/offenders/texas/katy
+37,Vernal,UT,Uintah County,10698,96,89,89.74,https://www.predator.app/offenders/utah/vernal
+38,Sterling,CO,Logan County,13114,117,93,89.22,https://www.predator.app/offenders/colorado/sterling
+39,Bogalusa,LA,Washington Parish,10367,92,87,88.74,https://www.predator.app/offenders/louisiana/bogalusa
+40,Griffin,GA,Spalding County,23994,212,203,88.36,https://www.predator.app/offenders/georgia/griffin
+41,Elkton,MD,Cecil County,15977,140,133,87.63,https://www.predator.app/offenders/maryland/elkton
+42,Donna,TX,Hidalgo County,16876,147,139,87.11,https://www.predator.app/offenders/texas/donna
+43,Naples,FL,Collier County,20168,174,172,86.28,https://www.predator.app/offenders/florida/naples
+44,St. Louis,MO,St. Louis city,279695,2401,2393,85.84,https://www.predator.app/offenders/missouri/st-louis
+45,Wisconsin Rapids,WI,Wood County,18675,159,159,85.14,https://www.predator.app/offenders/wisconsin/wisconsin-rapids
+46,York,PA,York County,45241,381,367,84.22,https://www.predator.app/offenders/pennsylvania/york
+47,New Port Richey,FL,Pasco County,18130,152,151,83.84,https://www.predator.app/offenders/florida/new-port-richey
+48,St. Augustine,FL,St. Johns County,16033,134,123,83.58,https://www.predator.app/offenders/florida/st-augustine
+49,Mansfield,OH,Richland County,47593,397,387,83.42,https://www.predator.app/offenders/ohio/mansfield
+50,Lincolnton,NC,Lincoln County,12353,102,94,82.57,https://www.predator.app/offenders/north-carolina/lincolnton
+51,West Monroe,LA,Ouachita Parish,12476,103,99,82.56,https://www.predator.app/offenders/louisiana/west-monroe
+52,Dallas,GA,Paulding County,15062,124,118,82.33,https://www.predator.app/offenders/georgia/dallas
+53,Mechanicsburg,PA,Cumberland County,10085,83,82,82.30,https://www.predator.app/offenders/pennsylvania/mechanicsburg
+54,Lenoir,NC,Caldwell County,18280,150,143,82.06,https://www.predator.app/offenders/north-carolina/lenoir
+55,LaGrange,GA,Troup County,33564,275,261,81.93,https://www.predator.app/offenders/georgia/lagrange
+56,Claremore,OK,Rogers County,20602,168,146,81.55,https://www.predator.app/offenders/oklahoma/claremore
+57,Moultrie,GA,Colquitt County,14756,120,110,81.32,https://www.predator.app/offenders/georgia/moultrie
+58,Muskogee,OK,Muskogee County,36849,298,283,80.87,https://www.predator.app/offenders/oklahoma/muskogee
+59,Moss Point,MS,Jackson County,11791,95,86,80.57,https://www.predator.app/offenders/mississippi/moss-point
+60,Tomball,TX,Harris County,15152,122,119,80.52,https://www.predator.app/offenders/texas/tomball
+61,Hannibal,MO,Marion County,16809,134,133,79.72,https://www.predator.app/offenders/missouri/hannibal
+62,Columbia,SC,Richland County,144788,1145,914,79.08,https://www.predator.app/offenders/south-carolina/columbia
+63,Elgin,TX,Bastrop County,12438,98,97,78.79,https://www.predator.app/offenders/texas/elgin
+64,Davenport,IA,Scott County,100938,794,719,78.66,https://www.predator.app/offenders/iowa/davenport
+65,Henderson,TX,Rusk County,13485,106,97,78.61,https://www.predator.app/offenders/texas/henderson
+66,Malvern,AR,Hot Spring County,11082,87,86,78.51,https://www.predator.app/offenders/arkansas/malvern
+67,Butler,PA,Butler County,13010,102,99,78.40,https://www.predator.app/offenders/pennsylvania/butler
+68,Dayton,OH,Montgomery County,136346,1066,1036,78.18,https://www.predator.app/offenders/ohio/dayton
+69,Elkhorn,WI,Walworth County,10122,79,78,78.05,https://www.predator.app/offenders/wisconsin/elkhorn
+70,Azle,TX,Tarrant County,15046,117,115,77.76,https://www.predator.app/offenders/texas/azle
+71,Houma,LA,Terrebonne Parish,31671,246,240,77.67,https://www.predator.app/offenders/louisiana/houma
+72,Beckley,WV,Raleigh County,16515,128,123,77.51,https://www.predator.app/offenders/west-virginia/beckley
+73,Lebanon,MO,Laclede County,15538,120,118,77.23,https://www.predator.app/offenders/missouri/lebanon
+74,Marysville,CA,Yuba County,12714,98,92,77.08,https://www.predator.app/offenders/california/marysville
+75,St. Albans,WV,Putnam County,10301,79,74,76.69,https://www.predator.app/offenders/west-virginia/st-albans
+76,Sedalia,MO,Pettis County,22310,171,170,76.65,https://www.predator.app/offenders/missouri/sedalia
+77,McKeesport,PA,Allegheny County,17119,131,126,76.52,https://www.predator.app/offenders/pennsylvania/mckeesport
+78,Baraboo,WI,Sauk County,13096,100,98,76.36,https://www.predator.app/offenders/wisconsin/baraboo
+79,Johnstown,PA,Cambria County,17853,136,122,76.18,https://www.predator.app/offenders/pennsylvania/johnstown
+80,Williamsburg,VA,Williamsburg city,16030,122,121,76.11,https://www.predator.app/offenders/virginia/williamsburg
+81,Burlington,IA,Des Moines County,23637,179,149,75.73,https://www.predator.app/offenders/iowa/burlington
+82,Salisbury,NC,Rowan County,36579,276,257,75.45,https://www.predator.app/offenders/north-carolina/salisbury
+83,Moberly,MO,Randolph County,13337,100,100,74.98,https://www.predator.app/offenders/missouri/moberly
+84,Parkersburg,WV,Wood County,28834,216,208,74.91,https://www.predator.app/offenders/west-virginia/parkersburg
+85,Coatesville,PA,Chester County,13390,100,90,74.68,https://www.predator.app/offenders/pennsylvania/coatesville
+86,Pineville,LA,Rapides Parish,13966,104,97,74.47,https://www.predator.app/offenders/louisiana/pineville
+87,Hendersonville,NC,Henderson County,15656,116,115,74.09,https://www.predator.app/offenders/north-carolina/hendersonville
+88,Brownwood,TX,Brown County,18772,139,138,74.05,https://www.predator.app/offenders/texas/brownwood
+89,West Plains,MO,Howell County,12704,94,93,73.99,https://www.predator.app/offenders/missouri/west-plains
+90,Riverton,WY,Fremont County,10953,81,77,73.95,https://www.predator.app/offenders/wyoming/riverton
+91,Statesville,NC,Iredell County,31693,234,230,73.83,https://www.predator.app/offenders/north-carolina/statesville
+92,Lumberton,NC,Robeson County,18882,139,109,73.62,https://www.predator.app/offenders/north-carolina/lumberton
+93,Ogden,UT,Weber County,88656,652,644,73.54,https://www.predator.app/offenders/utah/ogden
+94,Eden,NC,Rockingham County,15399,113,112,73.38,https://www.predator.app/offenders/north-carolina/eden
+95,Martinsville,VA,Martinsville city,13834,101,100,73.01,https://www.predator.app/offenders/virginia/martinsville
+96,Kings Mountain,NC,Cleveland County,11797,86,84,72.90,https://www.predator.app/offenders/north-carolina/kings-mountain
+97,Mount Vernon,IL,Jefferson County,14162,103,99,72.73,https://www.predator.app/offenders/illinois/mount-vernon
+98,Sumter,SC,Sumter County,42958,312,291,72.63,https://www.predator.app/offenders/south-carolina/sumter
+99,Talladega,AL,Talladega County,14693,106,93,72.14,https://www.predator.app/offenders/alabama/talladega
+100,Petersburg,VA,Petersburg city,34058,245,241,71.94,https://www.predator.app/offenders/virginia/petersburg
+101,Jamestown,ND,Stutsman County,15789,113,113,71.57,https://www.predator.app/offenders/north-dakota/jamestown
+102,Lima,OH,Allen County,34690,248,246,71.49,https://www.predator.app/offenders/ohio/lima
+103,Spring,TX,Harris County,54298,388,387,71.46,https://www.predator.app/offenders/texas/spring
+104,Reidsville,NC,Rockingham County,14646,104,104,71.01,https://www.predator.app/offenders/north-carolina/reidsville
+105,Palatka,FL,Putnam County,10867,77,69,70.86,https://www.predator.app/offenders/florida/palatka
+106,Newton,NC,Catawba County,13571,96,80,70.74,https://www.predator.app/offenders/north-carolina/newton
+107,Marion,IN,Grant County,29081,205,201,70.49,https://www.predator.app/offenders/indiana/marion
+108,Wausau,WI,Marathon County,40262,283,283,70.29,https://www.predator.app/offenders/wisconsin/wausau
+109,Guthrie,OK,Logan County,11682,82,76,70.19,https://www.predator.app/offenders/oklahoma/guthrie
+110,Vero Beach,FL,Indian River County,17556,123,120,70.06,https://www.predator.app/offenders/florida/vero-beach
+111,Anniston,AL,Calhoun County,21127,148,141,70.05,https://www.predator.app/offenders/alabama/anniston
+112,Thibodaux,LA,Lafourche Parish,15569,109,102,70.01,https://www.predator.app/offenders/louisiana/thibodaux
+113,Fairmont,WV,Marion County,18063,126,99,69.76,https://www.predator.app/offenders/west-virginia/fairmont
+114,Greenwood,SC,Greenwood County,22667,158,144,69.70,https://www.predator.app/offenders/south-carolina/greenwood
+115,East Cleveland,OH,Cuyahoga County,13402,93,91,69.39,https://www.predator.app/offenders/ohio/east-cleveland
+116,Bristol,VA,Bristol city,16316,113,110,69.26,https://www.predator.app/offenders/virginia/bristol
+117,Kinston,NC,Lenoir County,19519,135,129,69.16,https://www.predator.app/offenders/north-carolina/kinston
+118,Monroe,GA,Walton County,16270,112,110,68.84,https://www.predator.app/offenders/georgia/monroe
+119,Thomasville,GA,Thomas County,18604,128,112,68.80,https://www.predator.app/offenders/georgia/thomasville
+120,Clarksburg,WV,Harrison County,15262,105,92,68.80,https://www.predator.app/offenders/west-virginia/clarksburg
+121,Leavenworth,KS,Leavenworth County,37370,257,245,68.77,https://www.predator.app/offenders/kansas/leavenworth
+122,Chester,PA,Delaware County,34052,234,204,68.72,https://www.predator.app/offenders/pennsylvania/chester
+123,Fulton,NY,Oswego County,11234,77,76,68.54,https://www.predator.app/offenders/new-york/fulton
+124,Safford,AZ,Graham County,10257,70,64,68.25,https://www.predator.app/offenders/arizona/safford
+125,Marinette,WI,Marinette County,11139,76,76,68.23,https://www.predator.app/offenders/wisconsin/marinette
+126,Blackfoot,ID,Bingham County,13224,90,80,68.06,https://www.predator.app/offenders/idaho/blackfoot
+127,Charleston,WV,Kanawha County,46482,316,255,67.98,https://www.predator.app/offenders/west-virginia/charleston
+128,Conway,SC,Horry County,29656,201,169,67.78,https://www.predator.app/offenders/south-carolina/conway
+129,Youngstown,OH,Mahoning County,59123,400,395,67.66,https://www.predator.app/offenders/ohio/youngstown
+130,Cairo,GA,Grady County,10057,68,55,67.61,https://www.predator.app/offenders/georgia/cairo
+131,Morganton,NC,Burke County,17825,120,111,67.32,https://www.predator.app/offenders/north-carolina/morganton
+132,Arkansas City,KS,Cowley County,11761,79,77,67.17,https://www.predator.app/offenders/kansas/arkansas-city
+133,Mount Airy,NC,Surry County,10583,71,69,67.09,https://www.predator.app/offenders/north-carolina/mount-airy
+134,New Iberia,LA,Iberia Parish,26849,179,168,66.67,https://www.predator.app/offenders/louisiana/new-iberia
+135,Laurinburg,NC,Scotland County,15130,100,85,66.09,https://www.predator.app/offenders/north-carolina/laurinburg
+136,Ottumwa,IA,Wapello County,25648,169,141,65.89,https://www.predator.app/offenders/iowa/ottumwa
+137,Sweetwater,TX,Nolan County,10196,67,65,65.71,https://www.predator.app/offenders/texas/sweetwater
+138,Alliance,OH,Stark County,21523,141,140,65.51,https://www.predator.app/offenders/ohio/alliance
+139,Bastrop,TX,Bastrop County,12720,83,80,65.25,https://www.predator.app/offenders/texas/bastrop
+140,Conyers,GA,Rockdale County,20111,131,121,65.14,https://www.predator.app/offenders/georgia/conyers
+141,Abbeville,LA,Vermilion Parish,10902,71,67,65.13,https://www.predator.app/offenders/louisiana/abbeville
+142,Lexington,SC,Lexington County,25354,165,156,65.08,https://www.predator.app/offenders/south-carolina/lexington
+143,Spring Lake,NC,Cumberland County,11530,75,72,65.05,https://www.predator.app/offenders/north-carolina/spring-lake
+144,Ravenna,OH,Portage County,11236,73,69,64.97,https://www.predator.app/offenders/ohio/ravenna
+145,Cumberland,MD,Allegany County,18643,121,111,64.90,https://www.predator.app/offenders/maryland/cumberland
+146,Winchester,VA,Winchester city,27800,180,178,64.75,https://www.predator.app/offenders/virginia/winchester
+147,Somerset,KY,Pulaski County,12389,80,71,64.57,https://www.predator.app/offenders/kentucky/somerset
+148,Mercedes,TX,Hidalgo County,17535,113,104,64.44,https://www.predator.app/offenders/texas/mercedes
+149,Council Bluffs,IA,Pottawattamie County,62665,403,348,64.31,https://www.predator.app/offenders/iowa/council-bluffs
+150,Henderson,NC,Vance County,14807,95,91,64.16,https://www.predator.app/offenders/north-carolina/henderson
+151,East St. Louis,IL,St. Clair County,17808,114,112,64.02,https://www.predator.app/offenders/illinois/east-st-louis
+152,Burlington,WI,Racine County,10939,70,70,63.99,https://www.predator.app/offenders/wisconsin/burlington
+153,Tifton,GA,Tift County,17385,111,99,63.85,https://www.predator.app/offenders/georgia/tifton
+154,Elizabeth City,NC,Pasquotank County,19028,121,114,63.59,https://www.predator.app/offenders/north-carolina/elizabeth-city
+155,Greenville,SC,Greenville County,74371,471,457,63.33,https://www.predator.app/offenders/south-carolina/greenville
+156,Calhoun,GA,Gordon County,19592,124,99,63.29,https://www.predator.app/offenders/georgia/calhoun
+157,Rockport,TX,Aransas County,11069,70,65,63.24,https://www.predator.app/offenders/texas/rockport
+158,Terrell,TX,Kaufman County,22977,145,144,63.11,https://www.predator.app/offenders/texas/terrell
+159,Chillicothe,OH,Ross County,21769,137,132,62.93,https://www.predator.app/offenders/ohio/chillicothe
+160,Albemarle,NC,Stanly County,17344,109,108,62.85,https://www.predator.app/offenders/north-carolina/albemarle
+161,Florence,SC,Florence County,40923,257,234,62.80,https://www.predator.app/offenders/south-carolina/florence
+162,Centralia,IL,Marion County,11787,74,74,62.78,https://www.predator.app/offenders/illinois/centralia
+163,Paris,TN,Henry County,10517,66,60,62.76,https://www.predator.app/offenders/tennessee/paris
+164,Front Royal,VA,Warren County,15628,98,98,62.71,https://www.predator.app/offenders/virginia/front-royal
+165,Mexico,MO,Audrain County,11482,72,67,62.71,https://www.predator.app/offenders/missouri/mexico
+166,Athens,TX,Henderson County,13575,85,80,62.62,https://www.predator.app/offenders/texas/athens
+167,Hereford,TX,Deaf Smith County,14860,93,91,62.58,https://www.predator.app/offenders/texas/hereford
+168,Paducah,KY,McCracken County,26712,167,161,62.52,https://www.predator.app/offenders/kentucky/paducah
+169,Rutland,VT,Rutland County,15565,97,7,62.32,https://www.predator.app/offenders/vermont/rutland
+170,Big Spring,TX,Howard County,22541,140,137,62.11,https://www.predator.app/offenders/texas/big-spring
+171,Morgan City,LA,St. Mary Parish,10813,67,64,61.96,https://www.predator.app/offenders/louisiana/morgan-city
+172,Snyder,TX,Scurry County,11151,69,69,61.88,https://www.predator.app/offenders/texas/snyder
+173,Bainbridge,GA,Decatur County,14586,90,84,61.70,https://www.predator.app/offenders/georgia/bainbridge
+174,Waynesville,NC,Haywood County,10709,66,60,61.63,https://www.predator.app/offenders/north-carolina/waynesville
+175,Americus,GA,Sumter County,15742,97,89,61.62,https://www.predator.app/offenders/georgia/americus
+176,Dublin,GA,Laurens County,16233,100,94,61.60,https://www.predator.app/offenders/georgia/dublin
+177,Easley,SC,Pickens County,27001,166,161,61.48,https://www.predator.app/offenders/south-carolina/easley
+178,Fulton,MO,Callaway County,12573,77,76,61.24,https://www.predator.app/offenders/missouri/fulton
+179,Canton,MS,Madison County,10777,66,59,61.24,https://www.predator.app/offenders/mississippi/canton
+180,Dover,DE,Kent County,40191,246,230,61.21,https://www.predator.app/offenders/delaware/dover
+181,Myrtle Beach,SC,Horry County,40535,248,219,61.18,https://www.predator.app/offenders/south-carolina/myrtle-beach
+182,Cartersville,GA,Bartow County,25082,153,132,61.00,https://www.predator.app/offenders/georgia/cartersville
+183,Meridian,MS,Lauderdale County,33549,204,182,60.81,https://www.predator.app/offenders/mississippi/meridian
+184,Picayune,MS,Pearl River County,12017,73,68,60.75,https://www.predator.app/offenders/mississippi/picayune
+185,Palmetto,FL,Manatee County,13682,83,81,60.66,https://www.predator.app/offenders/florida/palmetto
+186,Rome,GA,Floyd County,38747,235,225,60.65,https://www.predator.app/offenders/georgia/rome
+187,Tahlequah,OK,Cherokee County,17319,105,86,60.63,https://www.predator.app/offenders/oklahoma/tahlequah
+188,Lawrenceville,GA,Gwinnett County,31877,193,185,60.55,https://www.predator.app/offenders/georgia/lawrenceville
+189,Douglasville,GA,Douglas County,40540,245,228,60.43,https://www.predator.app/offenders/georgia/douglasville
+190,Kilgore,TX,Gregg County,13583,82,80,60.37,https://www.predator.app/offenders/texas/kilgore
+191,West Columbia,SC,Lexington County,18418,111,106,60.27,https://www.predator.app/offenders/south-carolina/west-columbia
+192,Lawrenceburg,TN,Lawrence County,12112,73,69,60.27,https://www.predator.app/offenders/tennessee/lawrenceburg
+193,Grenada,MS,Grenada County,12138,73,64,60.14,https://www.predator.app/offenders/mississippi/grenada
+194,Texarkana,TX,Bowie County,35971,216,214,60.05,https://www.predator.app/offenders/texas/texarkana
+195,Roanoke,VA,Roanoke city,97912,584,582,59.65,https://www.predator.app/offenders/virginia/roanoke
+196,Auburn,CA,Placer County,13780,82,71,59.51,https://www.predator.app/offenders/california/auburn
+197,Wilmington,DE,New Castle County,73176,435,404,59.45,https://www.predator.app/offenders/delaware/wilmington
+198,Danville,IL,Vermilion County,27981,166,165,59.33,https://www.predator.app/offenders/illinois/danville
+199,Mineral Wells,TX,Palo Pinto County,15688,93,90,59.28,https://www.predator.app/offenders/texas/mineral-wells
+200,Palestine,TX,Anderson County,19583,116,78,59.24,https://www.predator.app/offenders/texas/palestine
+201,Ozark,AL,Dale County,14368,85,80,59.16,https://www.predator.app/offenders/alabama/ozark
+202,Defiance,OH,Defiance County,17180,101,99,58.79,https://www.predator.app/offenders/ohio/defiance
+203,Opelousas,LA,St. Landry Parish,15176,89,84,58.65,https://www.predator.app/offenders/louisiana/opelousas
+204,Scottsbluff,NE,Scotts Bluff County,14323,84,84,58.65,https://www.predator.app/offenders/nebraska/scottsbluff
+205,Cheyenne,WY,Laramie County,65704,384,366,58.44,https://www.predator.app/offenders/wyoming/cheyenne
+206,Batavia,NY,Genesee County,15071,88,86,58.39,https://www.predator.app/offenders/new-york/batavia
+207,Corinth,MS,Alcorn County,14219,83,71,58.37,https://www.predator.app/offenders/mississippi/corinth
+208,Douglas,GA,Coffee County,11828,69,58,58.34,https://www.predator.app/offenders/georgia/douglas
+209,Zephyrhills,FL,Pasco County,22304,130,126,58.29,https://www.predator.app/offenders/florida/zephyrhills
+210,Beaumont,TX,Jefferson County,112893,653,644,57.84,https://www.predator.app/offenders/texas/beaumont
+211,Streator,IL,LaSalle County,12295,71,70,57.75,https://www.predator.app/offenders/illinois/streator
+212,Alton,IL,Madison County,24967,143,143,57.28,https://www.predator.app/offenders/illinois/alton
+213,Pine Bluff,AR,Jefferson County,38785,222,222,57.24,https://www.predator.app/offenders/arkansas/pine-bluff
+214,Mattoon,IL,Coles County,16602,95,94,57.22,https://www.predator.app/offenders/illinois/mattoon
+215,Dyersburg,TN,Dyer County,15915,91,82,57.18,https://www.predator.app/offenders/tennessee/dyersburg
+216,Beloit,WI,Rock County,36633,209,208,57.05,https://www.predator.app/offenders/wisconsin/beloit
+217,Endicott,NY,Broome County,13199,75,72,56.82,https://www.predator.app/offenders/new-york/endicott
+218,Appleton,WI,Outagamie County,75344,428,428,56.81,https://www.predator.app/offenders/wisconsin/appleton
+219,Kingman,AZ,Mohave County,35383,201,183,56.81,https://www.predator.app/offenders/arizona/kingman
+220,Hammond,LA,Tangipahoa Parish,23426,133,118,56.77,https://www.predator.app/offenders/louisiana/hammond
+221,Jackson,TN,Madison County,69303,393,346,56.71,https://www.predator.app/offenders/tennessee/jackson
+222,Red Bluff,CA,Tehama County,14286,81,75,56.70,https://www.predator.app/offenders/california/red-bluff
+223,Miami,OK,Ottawa County,12886,73,67,56.65,https://www.predator.app/offenders/oklahoma/miami
+224,Manchester,TN,Coffee County,13484,76,76,56.36,https://www.predator.app/offenders/tennessee/manchester
+225,Natchez,MS,Adams County,14233,80,75,56.21,https://www.predator.app/offenders/mississippi/natchez
+226,Sylacauga,AL,Talladega County,12123,68,64,56.09,https://www.predator.app/offenders/alabama/sylacauga
+227,Carthage,MO,Jasper County,15703,88,87,56.04,https://www.predator.app/offenders/missouri/carthage
+228,Jacksonville,TX,Cherokee County,14639,82,80,56.01,https://www.predator.app/offenders/texas/jacksonville
+229,Kewanee,IL,Henry County,12146,68,68,55.99,https://www.predator.app/offenders/illinois/kewanee
+230,Port Lavaca,TX,Calhoun County,11299,63,63,55.76,https://www.predator.app/offenders/texas/port-lavaca
+231,Gainesville,GA,Hall County,47712,266,252,55.75,https://www.predator.app/offenders/georgia/gainesville
+232,Gloversville,NY,Fulton County,14894,83,80,55.73,https://www.predator.app/offenders/new-york/gloversville
+233,Greeneville,TN,Greene County,15979,89,84,55.70,https://www.predator.app/offenders/tennessee/greeneville
+234,Okmulgee,OK,Okmulgee County,11354,63,60,55.49,https://www.predator.app/offenders/oklahoma/okmulgee
+235,Thomasville,NC,Davidson County,27605,153,148,55.42,https://www.predator.app/offenders/north-carolina/thomasville
+236,Beeville,TX,Bee County,13176,73,71,55.40,https://www.predator.app/offenders/texas/beeville
+237,Lancaster,PA,Lancaster County,58441,322,316,55.10,https://www.predator.app/offenders/pennsylvania/lancaster
+238,Sapulpa,OK,Creek County,23297,128,118,54.94,https://www.predator.app/offenders/oklahoma/sapulpa
+239,Akron,OH,Summit County,189664,1041,1001,54.89,https://www.predator.app/offenders/ohio/akron
+240,Ocala,FL,Marion County,70251,384,357,54.66,https://www.predator.app/offenders/florida/ocala
+241,Hagerstown,MD,Washington County,43909,240,228,54.66,https://www.predator.app/offenders/maryland/hagerstown
+242,Lufkin,TX,Angelina County,34399,188,182,54.65,https://www.predator.app/offenders/texas/lufkin
+243,Grand Junction,CO,Mesa County,70554,385,310,54.57,https://www.predator.app/offenders/colorado/grand-junction
+244,Weatherford,TX,Parker County,39397,215,211,54.57,https://www.predator.app/offenders/texas/weatherford
+245,Campbellsville,KY,Taylor County,11820,64,58,54.15,https://www.predator.app/offenders/kentucky/campbellsville
+246,Owensboro,KY,Daviess County,60675,328,292,54.06,https://www.predator.app/offenders/kentucky/owensboro
+247,Sheboygan,WI,Sheboygan County,49624,268,267,54.01,https://www.predator.app/offenders/wisconsin/sheboygan
+248,Logansport,IN,Cass County,18168,98,93,53.94,https://www.predator.app/offenders/indiana/logansport
+249,Branson,MO,Taney County,12869,69,66,53.62,https://www.predator.app/offenders/missouri/branson
+250,Gary,IN,Lake County,67555,362,352,53.59,https://www.predator.app/offenders/indiana/gary
