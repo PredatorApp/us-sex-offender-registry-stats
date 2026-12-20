@@ -1,157 +1,157 @@
 group,jurisdiction_name,source_code,official_registry_url,referenced_in_dataset,has_live_data,sync_cadence_days,active_records,last_synced_at,predator_page_url
-states,Alabama,state:al,http://www.communitynotification.com/cap_main.php?office=54247,false,true,1,12588,2026-12-19T10:37:05.164Z,https://www.predator.app/offenders/alabama
-states,Alaska,state:ak,https://dps.alaska.gov/sorweb/,false,true,1,3818,2026-12-19T08:24:00.296Z,https://www.predator.app/offenders/alaska
-states,Arizona,state:az,https://www.azdps.gov/services/public-services-center/sex-offender-compliance,false,true,1,13949,2026-12-20T05:15:25.488Z,https://www.predator.app/offenders/arizona
-states,Arkansas,state:ar,https://www.ark.org/offender-search/index.php,true,true,1,6515,2026-12-19T08:29:42.265Z,https://www.predator.app/offenders/arkansas
+states,Alabama,state:al,http://www.communitynotification.com/cap_main.php?office=54247,false,true,1,12588,2026-12-20T07:27:23.812Z,https://www.predator.app/offenders/alabama
+states,Alaska,state:ak,https://dps.alaska.gov/sorweb/,false,true,1,3818,2026-12-20T06:51:19.824Z,https://www.predator.app/offenders/alaska
+states,Arizona,state:az,https://www.azdps.gov/services/public-services-center/sex-offender-compliance,false,true,1,13949,2026-12-20T07:12:42.990Z,https://www.predator.app/offenders/arizona
+states,Arkansas,state:ar,https://www.ark.org/offender-search/index.php,true,true,1,6520,2026-12-20T07:03:11.534Z,https://www.predator.app/offenders/arkansas
 states,California,state:ca,https://www.meganslaw.ca.gov/,true,true,2,60451,2026-12-18T13:29:06.826Z,https://www.predator.app/offenders/california
-states,Colorado,state:co,https://www.colorado.gov/apps/cdps/sor/,true,true,2,12975,2026-12-18T07:47:00.987Z,https://www.predator.app/offenders/colorado
-states,Connecticut,state:ct,http://www.communitynotification.com/cap_office_disclaimer.php?office=54567,false,true,1,4972,2026-12-20T05:19:52.141Z,https://www.predator.app/offenders/connecticut
-states,Delaware,state:de,https://sexoffender.dsp.delaware.gov/,true,true,2,2856,2026-12-18T06:59:24.454Z,https://www.predator.app/offenders/delaware
-states,District of Columbia,territory:dc,https://sexoffender.dc.gov/,false,true,1,899,2026-12-19T08:15:06.151Z,https://www.predator.app/offenders/district-of-columbia
-states,Florida,state:fl,https://offender.fdle.state.fl.us/offender/sops/search.jsf,true,true,1,94277,2026-12-19T08:18:27.902Z,https://www.predator.app/offenders/florida
-states,Georgia,state:ga,https://state.sor.gbi.ga.gov/sort_public/,true,true,2,26771,2026-12-19T09:15:01.030Z,https://www.predator.app/offenders/georgia
-states,Hawaii,state:hi,https://sexoffenders.ehawaii.gov:443/coveredoffender/,true,true,1,2943,2026-12-19T08:20:49.116Z,https://www.predator.app/offenders/hawaii
-states,Idaho,state:id,https://apps.isp.idaho.gov/sor_id/,true,true,1,5414,2026-12-19T08:22:23.923Z,https://www.predator.app/offenders/idaho
-states,Illinois,state:il,https://isp.illinois.gov/Sor,true,true,1,29969,2026-12-19T08:18:38.888Z,https://www.predator.app/offenders/illinois
-states,Indiana,state:in,https://www.icrimewatch.net/indiana.php,true,true,1,14326,2026-12-19T13:32:49.472Z,https://www.predator.app/offenders/indiana
-states,Iowa,state:ia,https://www.iowasexoffender.gov/,true,true,1,7983,2026-12-19T08:25:36.889Z,https://www.predator.app/offenders/iowa
-states,Kansas,state:ks,https://www.kansas.gov/kbi/,false,true,1,11679,2026-12-19T08:40:02.678Z,https://www.predator.app/offenders/kansas
-states,Kentucky,state:ky,http://kspsor.state.ky.us/,true,true,2,10468,2026-12-18T07:17:51.278Z,https://www.predator.app/offenders/kentucky
-states,Louisiana,state:la,https://www.icrimewatch.net/louisiana.php,true,true,1,12989,2026-12-20T01:31:11.521Z,https://www.predator.app/offenders/louisiana
-states,Maine,state:me,https://apps.web.maine.gov/cgi-bin/sor/index.pl,true,true,1,2646,2026-12-19T08:15:23.993Z,https://www.predator.app/offenders/maine
-states,Maryland,state:md,https://dpscs.maryland.gov/onlineservs/socem/default.shtml,false,true,1,7920,2026-12-20T05:15:10.616Z,https://www.predator.app/offenders/maryland
-states,Massachusetts,state:ma,http://www.mass.gov/eopss/agencies/sorb,false,true,2,4410,2026-12-18T07:03:21.613Z,https://www.predator.app/offenders/massachusetts
-states,Michigan,state:mi,https://mspsor.com/,true,true,1,16147,2026-12-19T08:24:12.143Z,https://www.predator.app/offenders/michigan
-states,Minnesota - Bureau of Criminal Apprehension,state:mn,https://mn.gov/doc/family-visitor/search-individuals-fugitives/,true,true,1,762,2026-12-19T08:15:10.416Z,https://www.predator.app/offenders/minnesota
-states,Minnesota - Department of Corrections,state:mn,https://mn.gov/doc/family-visitor/search-individuals-fugitives/,true,true,1,762,2026-12-19T08:15:10.416Z,https://www.predator.app/offenders/minnesota
-states,Mississippi,state:ms,http://state.sor.dps.ms.gov/,true,true,2,9325,2026-12-18T07:24:27.054Z,https://www.predator.app/offenders/mississippi
-states,Missouri,state:mo,https://www.mshp.dps.missouri.gov/CJ38/search.jsp,true,true,1,22161,2026-12-19T08:26:52.141Z,https://www.predator.app/offenders/missouri
-states,Montana,state:mt,https://www.dojmt.gov/sexual-or-violent-offender-registry/,true,true,1,3102,2026-12-19T08:22:37.774Z,https://www.predator.app/offenders/montana
-states,Nebraska,state:ne,https://sor.nebraska.gov/,true,true,1,7012,2026-12-19T08:47:26.598Z,https://www.predator.app/offenders/nebraska
+states,Colorado,state:co,https://www.colorado.gov/apps/cdps/sor/,true,true,2,12908,2026-12-20T09:21:10.551Z,https://www.predator.app/offenders/colorado
+states,Connecticut,state:ct,http://www.communitynotification.com/cap_office_disclaimer.php?office=54567,false,true,1,4972,2026-12-20T07:08:40.504Z,https://www.predator.app/offenders/connecticut
+states,Delaware,state:de,https://sexoffender.dsp.delaware.gov/,true,true,2,2858,2026-12-20T06:32:17.759Z,https://www.predator.app/offenders/delaware
+states,District of Columbia,territory:dc,https://sexoffender.dc.gov/,false,true,1,899,2026-12-20T06:19:32.534Z,https://www.predator.app/offenders/district-of-columbia
+states,Florida,state:fl,https://offender.fdle.state.fl.us/offender/sops/search.jsf,true,true,1,94277,2026-12-20T06:30:28.469Z,https://www.predator.app/offenders/florida
+states,Georgia,state:ga,https://state.sor.gbi.ga.gov/sort_public/,true,true,2,26771,2026-12-20T06:47:06.280Z,https://www.predator.app/offenders/georgia
+states,Hawaii,state:hi,https://sexoffenders.ehawaii.gov:443/coveredoffender/,true,true,1,2943,2026-12-20T08:30:00.807Z,https://www.predator.app/offenders/hawaii
+states,Idaho,state:id,https://apps.isp.idaho.gov/sor_id/,true,true,1,5414,2026-12-20T06:44:08.652Z,https://www.predator.app/offenders/idaho
+states,Illinois,state:il,https://isp.illinois.gov/Sor,true,true,1,29972,2026-12-20T06:31:40.642Z,https://www.predator.app/offenders/illinois
+states,Indiana,state:in,https://www.icrimewatch.net/indiana.php,true,true,1,14326,2026-12-20T07:18:53.469Z,https://www.predator.app/offenders/indiana
+states,Iowa,state:ia,https://www.iowasexoffender.gov/,true,true,1,7983,2026-12-20T07:03:16.822Z,https://www.predator.app/offenders/iowa
+states,Kansas,state:ks,https://www.kansas.gov/kbi/,false,true,1,11157,2026-12-20T07:03:39.708Z,https://www.predator.app/offenders/kansas
+states,Kentucky,state:ky,http://kspsor.state.ky.us/,true,true,2,10465,2026-12-20T06:56:42.630Z,https://www.predator.app/offenders/kentucky
+states,Louisiana,state:la,https://www.icrimewatch.net/louisiana.php,true,true,1,12990,2026-12-20T07:16:47.441Z,https://www.predator.app/offenders/louisiana
+states,Maine,state:me,https://apps.web.maine.gov/cgi-bin/sor/index.pl,true,true,1,2647,2026-12-20T06:22:39.273Z,https://www.predator.app/offenders/maine
+states,Maryland,state:md,https://dpscs.maryland.gov/onlineservs/socem/default.shtml,false,true,1,7922,2026-12-20T07:12:03.599Z,https://www.predator.app/offenders/maryland
+states,Massachusetts,state:ma,http://www.mass.gov/eopss/agencies/sorb,false,true,2,4412,2026-12-20T06:33:46.745Z,https://www.predator.app/offenders/massachusetts
+states,Michigan,state:mi,https://mspsor.com/,true,true,1,16147,2026-12-20T06:57:45.474Z,https://www.predator.app/offenders/michigan
+states,Minnesota - Bureau of Criminal Apprehension,state:mn,https://mn.gov/doc/family-visitor/search-individuals-fugitives/,true,true,1,762,2026-12-20T08:49:50.848Z,https://www.predator.app/offenders/minnesota
+states,Minnesota - Department of Corrections,state:mn,https://mn.gov/doc/family-visitor/search-individuals-fugitives/,true,true,1,762,2026-12-20T08:49:50.848Z,https://www.predator.app/offenders/minnesota
+states,Mississippi,state:ms,http://state.sor.dps.ms.gov/,true,true,2,9323,2026-12-20T07:01:23.431Z,https://www.predator.app/offenders/mississippi
+states,Missouri,state:mo,https://www.mshp.dps.missouri.gov/CJ38/search.jsp,true,true,1,22166,2026-12-20T06:50:18.511Z,https://www.predator.app/offenders/missouri
+states,Montana,state:mt,https://www.dojmt.gov/sexual-or-violent-offender-registry/,true,true,1,3101,2026-12-20T06:48:50.346Z,https://www.predator.app/offenders/montana
+states,Nebraska,state:ne,https://sor.nebraska.gov/,true,true,1,7012,2026-12-20T07:27:20.673Z,https://www.predator.app/offenders/nebraska
 states,Nevada,state:nv,https://sexoffenders.nv.gov/,true,true,2,6315,2026-12-18T09:45:34.588Z,https://www.predator.app/offenders/nevada
-states,New Hampshire,state:nh,https://business.nh.gov/NSOR/search.aspx,true,true,1,2587,2026-12-19T08:22:34.455Z,https://www.predator.app/offenders/new-hampshire
-states,New Jersey,state:nj,https://njsp.njoag.gov/nj-sex-offender-registry/,false,true,1,5177,2026-12-20T05:13:12.798Z,https://www.predator.app/offenders/new-jersey
-states,New Mexico,state:nm,http://communitynotification.com/nm/newmexico/,false,true,1,3198,2026-12-20T05:22:21.089Z,https://www.predator.app/offenders/new-mexico
-states,New York,state:ny,https://sor.criminaljustice.ny.gov/SomsPUB/,true,true,2,25388,2026-12-18T07:08:55.965Z,https://www.predator.app/offenders/new-york
-states,North Carolina,state:nc,https://sexoffender.ncsbi.gov/,true,true,1,32978,2026-12-19T08:13:01.066Z,https://www.predator.app/offenders/north-carolina
+states,New Hampshire,state:nh,https://business.nh.gov/NSOR/search.aspx,true,true,1,2588,2026-12-20T06:46:59.952Z,https://www.predator.app/offenders/new-hampshire
+states,New Jersey,state:nj,https://njsp.njoag.gov/nj-sex-offender-registry/,false,true,1,5176,2026-12-20T07:09:27.860Z,https://www.predator.app/offenders/new-jersey
+states,New Mexico,state:nm,http://communitynotification.com/nm/newmexico/,false,true,1,3198,2026-12-20T07:09:15.227Z,https://www.predator.app/offenders/new-mexico
+states,New York,state:ny,https://sor.criminaljustice.ny.gov/SomsPUB/,true,true,2,25383,2026-12-20T06:41:28.108Z,https://www.predator.app/offenders/new-york
+states,North Carolina,state:nc,https://sexoffender.ncsbi.gov/,true,true,1,32978,2026-12-20T06:21:44.382Z,https://www.predator.app/offenders/north-carolina
 states,North Dakota,state:nd,https://sexoffender.nd.gov/offender/search,true,true,1,2376,2026-12-20T06:09:10.609Z,https://www.predator.app/offenders/north-dakota
-states,Ohio,state:oh,http://www.communitynotification.com/oh/ohio/,false,true,1,21883,2026-12-19T12:54:08.507Z,https://www.predator.app/offenders/ohio
-states,Oklahoma,state:ok,https://sors.doc.ok.gov/,true,true,1,10925,2026-12-20T01:17:38.230Z,https://www.predator.app/offenders/oklahoma
-states,Oregon,state:or,https://www.oregon.gov/osp/programs/SOR/Pages/default.aspx,false,true,1,2245,2026-12-19T08:23:43.062Z,https://www.predator.app/offenders/oregon
-states,Pennsylvania,state:pa,https://www.meganslaw.psp.pa.gov/Home/TermsAndConditions,false,true,2,25645,2026-12-19T13:08:23.879Z,https://www.predator.app/offenders/pennsylvania
-states,Rhode Island,state:ri,http://www.sheriffalerts.com/cap_main.php?office=56404,false,true,1,1417,2026-12-20T01:10:39.396Z,https://www.predator.app/offenders/rhode-island
-states,South Carolina,state:sc,https://scor.sled.sc.gov/ConditionsOfUse.Aspx,true,true,2,13652,2026-12-19T13:13:19.711Z,https://www.predator.app/offenders/south-carolina
+states,Ohio,state:oh,http://www.communitynotification.com/oh/ohio/,false,true,1,21883,2026-12-20T07:21:11.106Z,https://www.predator.app/offenders/ohio
+states,Oklahoma,state:ok,https://sors.doc.ok.gov/,true,true,1,10925,2026-12-20T06:48:26.259Z,https://www.predator.app/offenders/oklahoma
+states,Oregon,state:or,https://www.oregon.gov/osp/programs/SOR/Pages/default.aspx,false,true,1,2245,2026-12-20T06:51:41.773Z,https://www.predator.app/offenders/oregon
+states,Pennsylvania,state:pa,https://www.meganslaw.psp.pa.gov/Home/TermsAndConditions,false,true,2,25527,2026-12-20T07:40:02.820Z,https://www.predator.app/offenders/pennsylvania
+states,Rhode Island,state:ri,http://www.sheriffalerts.com/cap_main.php?office=56404,false,true,1,1417,2026-12-20T07:07:43.785Z,https://www.predator.app/offenders/rhode-island
+states,South Carolina,state:sc,https://scor.sled.sc.gov/ConditionsOfUse.Aspx,true,true,2,13652,2026-12-20T07:00:11.858Z,https://www.predator.app/offenders/south-carolina
 states,South Dakota,state:sd,https://sor.sd.gov/,true,true,1,4627,2026-12-20T06:08:26.558Z,https://www.predator.app/offenders/south-dakota
-states,Tennessee,state:tn,https://www.tn.gov/tbi/general-information/tennessee-sex-offender-registry.html,false,true,1,28518,2026-12-19T08:41:03.395Z,https://www.predator.app/offenders/tennessee
-states,Texas,state:tx,https://publicsite.dps.texas.gov/SexOffenderRegistry,true,true,1,109402,2026-12-19T08:12:11.188Z,https://www.predator.app/offenders/texas
-states,Utah,state:ut,http://www.communitynotification.com/cap_office_disclaimer.php?office=54438,false,true,1,12296,2026-12-19T18:00:19.995Z,https://www.predator.app/offenders/utah
-states,Vermont,state:vt,https://vcic.vermont.gov/sor,false,true,1,1415,2026-12-20T05:20:06.476Z,https://www.predator.app/offenders/vermont
-states,Virginia,state:va,https://www.vspsor.com/,true,true,1,26265,2026-12-19T08:19:15.249Z,https://www.predator.app/offenders/virginia
-states,Washington,state:wa,http://www.icrimewatch.net/washington.php,true,true,1,6894,2026-12-20T02:01:13.071Z,https://www.predator.app/offenders/washington
-states,West Virginia,state:wv,https://apps.wv.gov/StatePolice/SexOffender/Disclaimer?continueToUrl=http%3A%2F%2Fapps.wv.gov%2Fstatepolice%2Fsexoffender,true,true,1,5700,2026-12-19T08:11:32.730Z,https://www.predator.app/offenders/west-virginia
-states,Wisconsin,state:wi,https://appsdoc.wi.gov/public,true,true,1,17067,2026-12-19T08:27:21.766Z,https://www.predator.app/offenders/wisconsin
-states,Wyoming,state:wy,http://www.communitynotification.com/cap_main.php?office=55699,false,true,1,2670,2026-12-20T01:20:26.179Z,https://www.predator.app/offenders/wyoming
-territories,American Samoa,territory:as,https://americansamoa.nsopw.gov/,false,true,1,146,2026-12-19T08:14:16.894Z,
-territories,Guam,territory:gu,https://sor.guamcourts.gov/,false,true,1,863,2026-12-19T08:19:21.113Z,
-territories,Northern Mariana Islands,territory:mp,https://cnmi.nsopw.gov/,false,true,1,111,2026-12-19T08:16:41.615Z,
-territories,Puerto Rico,territory:pr,https://www.justicia.pr.gov/registros/,true,true,2,2938,2026-12-18T07:05:35.394Z,
-territories,U.S. Virgin Islands,territory:vi,https://usvi.nsopw.gov/,false,true,1,138,2026-12-19T08:09:47.649Z,
-tribes,Absentee Shawnee Tribe of Oklahoma,tribe:absentee-shawnee-tribe-of-oklahoma,https://astribe.nsopw.gov/,true,true,1,7,2026-12-19T08:14:17.419Z,
+states,Tennessee,state:tn,https://www.tn.gov/tbi/general-information/tennessee-sex-offender-registry.html,false,true,1,28520,2026-12-20T06:56:39.652Z,https://www.predator.app/offenders/tennessee
+states,Texas,state:tx,https://publicsite.dps.texas.gov/SexOffenderRegistry,true,true,1,109402,2026-12-20T06:14:38.198Z,https://www.predator.app/offenders/texas
+states,Utah,state:ut,http://www.communitynotification.com/cap_office_disclaimer.php?office=54438,false,true,1,12296,2026-12-20T07:11:49.170Z,https://www.predator.app/offenders/utah
+states,Vermont,state:vt,https://vcic.vermont.gov/sor,false,true,1,1415,2026-12-20T07:07:56.118Z,https://www.predator.app/offenders/vermont
+states,Virginia,state:va,https://www.vspsor.com/,true,true,1,26265,2026-12-20T06:33:00.436Z,https://www.predator.app/offenders/virginia
+states,Washington,state:wa,http://www.icrimewatch.net/washington.php,true,true,1,6894,2026-12-20T07:14:16.609Z,https://www.predator.app/offenders/washington
+states,West Virginia,state:wv,https://apps.wv.gov/StatePolice/SexOffender/Disclaimer?continueToUrl=http%3A%2F%2Fapps.wv.gov%2Fstatepolice%2Fsexoffender,true,true,1,5701,2026-12-20T06:18:39.398Z,https://www.predator.app/offenders/west-virginia
+states,Wisconsin,state:wi,https://appsdoc.wi.gov/public,true,true,1,17068,2026-12-20T07:11:01.541Z,https://www.predator.app/offenders/wisconsin
+states,Wyoming,state:wy,http://www.communitynotification.com/cap_main.php?office=55699,false,true,1,2670,2026-12-20T07:08:42.956Z,https://www.predator.app/offenders/wyoming
+territories,American Samoa,territory:as,https://americansamoa.nsopw.gov/,false,true,1,146,2026-12-20T06:19:26.370Z,
+territories,Guam,territory:gu,https://sor.guamcourts.gov/,false,true,1,863,2026-12-20T06:36:49.120Z,
+territories,Northern Mariana Islands,territory:mp,https://cnmi.nsopw.gov/,false,true,1,111,2026-12-20T08:27:44.737Z,
+territories,Puerto Rico,territory:pr,https://www.justicia.pr.gov/registros/,true,true,2,2940,2026-12-20T06:40:51.621Z,
+territories,U.S. Virgin Islands,territory:vi,https://usvi.nsopw.gov/,false,true,1,138,2026-12-20T06:21:00.927Z,
+tribes,Absentee Shawnee Tribe of Oklahoma,tribe:absentee-shawnee-tribe-of-oklahoma,https://astribe.nsopw.gov/,true,true,1,7,2026-12-20T06:15:07.569Z,
 tribes,Ak-Chin Indian Community,tribe:ak-chin-indian-community,https://ak-chin.nsopw.gov/,true,true,1,12,2026-12-20T06:09:24.884Z,
 tribes,Alabama-Coushatta Tribes of Texas,tribe:alabama-coushatta-tribes-of-texas,https://actribe.nsopw.gov/,true,true,1,1,2026-12-20T06:10:26.438Z,
-tribes,Blackfeet Nation,tribe:blackfeet-nation,https://blackfeet.nsopw.gov/,true,true,1,52,2026-12-19T08:14:14.161Z,
+tribes,Blackfeet Nation,tribe:blackfeet-nation,https://blackfeet.nsopw.gov/,true,true,1,52,2026-12-20T06:19:44.599Z,
 tribes,Bois Forte Band of Chippewa,tribe:bois-forte-band-of-chippewa,https://boisforte.nsopw.gov/,true,true,1,5,2026-12-20T06:07:58.882Z,
-tribes,Cherokee Nation,tribe:cherokee-nation,https://cherokee.nsopw.gov/,true,true,1,1592,2026-12-19T08:15:02.476Z,
-tribes,Cheyenne and Arapaho Tribes of Oklahoma,tribe:cheyenne-and-arapaho-tribes-of-oklahoma,https://catribes.nsopw.gov/,true,true,1,5,2026-12-19T08:10:44.525Z,
-tribes,Cheyenne River Sioux Tribe,tribe:cheyenne-river-sioux-tribe,https://cheyenneriver.nsopw.gov/,true,true,1,89,2026-12-19T08:09:56.617Z,
-tribes,Chickasaw Nation,tribe:chickasaw-nation,https://chickasaw.nsopw.gov/,true,true,1,59,2026-12-19T08:13:15.875Z,
-tribes,Chippewa Cree Tribe,tribe:chippewa-cree-tribe,https://chippewacree.nsopw.gov/,true,true,1,28,2026-12-19T08:12:51.355Z,
-tribes,Chitimacha Tribe of Louisiana,tribe:chitimacha-tribe-of-louisiana,https://chitimacha.nsopw.gov/,true,true,1,2,2026-12-19T08:07:16.768Z,
+tribes,Cherokee Nation,tribe:cherokee-nation,https://cherokee.nsopw.gov/,true,true,1,1592,2026-12-20T08:27:34.939Z,
+tribes,Cheyenne and Arapaho Tribes of Oklahoma,tribe:cheyenne-and-arapaho-tribes-of-oklahoma,https://catribes.nsopw.gov/,true,true,1,5,2026-12-20T06:14:43.707Z,
+tribes,Cheyenne River Sioux Tribe,tribe:cheyenne-river-sioux-tribe,https://cheyenneriver.nsopw.gov/,true,true,1,89,2026-12-20T06:19:07.676Z,
+tribes,Chickasaw Nation,tribe:chickasaw-nation,https://chickasaw.nsopw.gov/,true,true,1,59,2026-12-20T06:21:36.209Z,
+tribes,Chippewa Cree Tribe,tribe:chippewa-cree-tribe,https://chippewacree.nsopw.gov/,true,true,1,28,2026-12-20T06:23:14.739Z,
+tribes,Chitimacha Tribe of Louisiana,tribe:chitimacha-tribe-of-louisiana,https://chitimacha.nsopw.gov/,true,true,1,2,2026-12-20T06:17:22.465Z,
 tribes,Cocopah Tribe,tribe:cocopah-tribe,https://cocopah.nsopw.gov/,true,true,1,8,2026-12-20T06:07:44.899Z,
-tribes,Colorado River Indian Tribe,tribe:colorado-river-indian-tribe,https://crit.nsopw.gov/,true,true,1,28,2026-12-19T08:10:14.159Z,
+tribes,Colorado River Indian Tribe,tribe:colorado-river-indian-tribe,https://crit.nsopw.gov/,true,true,1,28,2026-12-20T06:14:04.411Z,
 tribes,Comanche Nation,tribe:comanche-nation,https://comanche.nsopw.gov/,true,true,1,7,2026-12-20T06:12:53.165Z,
-tribes,Confederated Tribes and Bands of the Yakama Nation,tribe:confederated-tribes-and-bands-of-the-yakama-nation,https://yakama.nsopw.gov/,true,true,1,92,2026-12-19T08:16:45.088Z,
-tribes,Confederated Tribes of the Colville Reservation,tribe:confederated-tribes-of-the-colville-reservation,https://colvilletribes.nsopw.gov/,true,true,1,37,2026-12-19T08:12:58.637Z,
-tribes,Confederated Tribes of the Umatilla Indian Reservation,tribe:confederated-tribes-of-the-umatilla-indian-reservation,https://ctuir.nsopw.gov/,true,true,1,20,2026-12-19T08:16:25.457Z,
+tribes,Confederated Tribes and Bands of the Yakama Nation,tribe:confederated-tribes-and-bands-of-the-yakama-nation,https://yakama.nsopw.gov/,true,true,1,92,2026-12-20T06:19:41.923Z,
+tribes,Confederated Tribes of the Colville Reservation,tribe:confederated-tribes-of-the-colville-reservation,https://colvilletribes.nsopw.gov/,true,true,1,37,2026-12-20T06:22:03.188Z,
+tribes,Confederated Tribes of the Umatilla Indian Reservation,tribe:confederated-tribes-of-the-umatilla-indian-reservation,https://ctuir.nsopw.gov/,true,true,1,20,2026-12-20T06:22:22.497Z,
 tribes,Confederated Tribes of the Warm Springs Reservation,tribe:confederated-tribes-of-the-warm-springs-reservation,https://warmsprings.nsopw.gov/,true,true,1,40,2026-12-20T06:09:27.871Z,
-tribes,Crow Tribe,tribe:crow-tribe,https://crownations.nsopw.gov/,true,true,1,28,2026-12-19T08:07:00.653Z,
-tribes,Eastern Band of Cherokee Indians,tribe:eastern-band-of-cherokee-indians,https://nc-cherokee.nsopw.gov/,true,true,1,52,2026-12-19T08:12:53.038Z,
+tribes,Crow Tribe,tribe:crow-tribe,https://crownations.nsopw.gov/,true,true,1,28,2026-12-20T06:19:37.533Z,
+tribes,Eastern Band of Cherokee Indians,tribe:eastern-band-of-cherokee-indians,https://nc-cherokee.nsopw.gov/,true,true,1,52,2026-12-20T06:22:14.441Z,
 tribes,Eastern Shoshone Tribe of the Wind River Reservation,tribe:eastern-shoshone-tribe-of-the-wind-river-reservation,https://northernarapaho.nsopw.gov/,true,false,1,0,2026-12-03T08:23:20.691Z,
 tribes,Ely Shoshone Tribe,tribe:ely-shoshone-tribe,https://elyshoshonetribe.nsopw.gov/,true,true,1,0,2026-12-20T06:09:54.828Z,
-tribes,Flandreau Santee Sioux Tribe,tribe:flandreau-santee-sioux-tribe,https://fsst.nsopw.gov/,true,true,1,5,2026-12-19T08:04:43.179Z,
-tribes,Fort Belknap Indian Community,tribe:fort-belknap-indian-community,https://ftbelknap.nsopw.gov/,true,true,1,17,2026-12-19T08:08:24.488Z,
+tribes,Flandreau Santee Sioux Tribe,tribe:flandreau-santee-sioux-tribe,https://fsst.nsopw.gov/,true,true,1,5,2026-12-20T06:23:05.675Z,
+tribes,Fort Belknap Indian Community,tribe:fort-belknap-indian-community,https://ftbelknap.nsopw.gov/,true,true,1,17,2026-12-20T06:19:44.613Z,
 tribes,Fort McDowell Yavapai Nation,tribe:fort-mcdowell-yavapai-nation,https://ftmcdowell.nsopw.gov/,true,true,1,4,2026-12-20T06:09:44.252Z,
-tribes,Fort Mojave Indian Tribe,tribe:fort-mojave-indian-tribe,https://mojaveindiantribe.nsopw.gov/,true,true,1,1,2026-12-19T08:06:24.067Z,
-tribes,Fort Peck Assiniboine and Sioux Tribes,tribe:fort-peck-assiniboine-and-sioux-tribes,https://fortpecktribes.nsopw.gov/,true,true,1,81,2026-12-19T08:15:30.824Z,
-tribes,Gila River Indian Community,tribe:gila-river-indian-community,https://gric.nsopw.gov/,true,true,1,104,2026-12-19T08:12:02.492Z,
-tribes,Grand Traverse Band of Ottawa and Chippewa Indians,tribe:grand-traverse-band-of-ottawa-and-chippewa-indians,https://gtb.nsopw.gov/,true,true,1,0,2026-12-19T08:12:28.493Z,
-tribes,Havasupai Tribe,tribe:havasupai-tribe,https://havasupai.nsopw.gov/,true,true,1,10,2026-12-19T08:16:10.386Z,
-tribes,Hopi Tribe,tribe:hopi-tribe,https://hopi.nsopw.gov/,true,true,1,28,2026-12-19T08:13:12.585Z,
-tribes,Hualapai Tribe,tribe:hualapai-tribe,https://hualapai.nsopw.gov/,true,true,1,21,2026-12-19T08:07:14.084Z,
+tribes,Fort Mojave Indian Tribe,tribe:fort-mojave-indian-tribe,https://mojaveindiantribe.nsopw.gov/,true,true,1,1,2026-12-20T06:15:20.314Z,
+tribes,Fort Peck Assiniboine and Sioux Tribes,tribe:fort-peck-assiniboine-and-sioux-tribes,https://fortpecktribes.nsopw.gov/,true,true,1,81,2026-12-20T06:20:26.508Z,
+tribes,Gila River Indian Community,tribe:gila-river-indian-community,https://gric.nsopw.gov/,true,true,1,104,2026-12-20T06:19:44.998Z,
+tribes,Grand Traverse Band of Ottawa and Chippewa Indians,tribe:grand-traverse-band-of-ottawa-and-chippewa-indians,https://gtb.nsopw.gov/,true,true,1,0,2026-12-20T06:14:39.329Z,
+tribes,Havasupai Tribe,tribe:havasupai-tribe,https://havasupai.nsopw.gov/,true,true,1,10,2026-12-20T06:18:16.907Z,
+tribes,Hopi Tribe,tribe:hopi-tribe,https://hopi.nsopw.gov/,true,true,1,28,2026-12-20T06:19:33.096Z,
+tribes,Hualapai Tribe,tribe:hualapai-tribe,https://hualapai.nsopw.gov/,true,true,1,21,2026-12-20T06:14:23.328Z,
 tribes,Iowa Tribe of Oklahoma,tribe:iowa-tribe-of-oklahoma,https://iowanation.nsopw.gov/,true,true,1,3,2026-12-20T06:08:46.516Z,
 tribes,Jicarilla Apache Nation,tribe:jicarilla-apache-nation,https://jicarilla.nsopw.gov/,true,true,1,12,2026-12-20T06:11:01.311Z,
-tribes,Kaibab Paiute Tribe,tribe:kaibab-paiute-tribe,https://kaibabpaiute.nsopw.gov/,true,true,1,4,2026-12-19T08:15:25.408Z,
-tribes,Kewa Pueblo,tribe:kewa-pueblo,https://kewapueblo.nsopw.gov/,true,true,1,22,2026-12-19T08:07:49.976Z,
-tribes,Keweenaw Bay Indian Community,tribe:keweenaw-bay-indian-community,https://kbic.nsopw.gov/,true,true,1,15,2026-12-19T08:13:51.007Z,
+tribes,Kaibab Paiute Tribe,tribe:kaibab-paiute-tribe,https://kaibabpaiute.nsopw.gov/,true,true,1,4,2026-12-20T06:18:18.450Z,
+tribes,Kewa Pueblo,tribe:kewa-pueblo,https://kewapueblo.nsopw.gov/,true,true,1,22,2026-12-20T06:14:55.380Z,
+tribes,Keweenaw Bay Indian Community,tribe:keweenaw-bay-indian-community,https://kbic.nsopw.gov/,true,true,1,15,2026-12-20T06:22:46.552Z,
 tribes,Kickapoo Tribe of Oklahoma,tribe:kickapoo-tribe-of-oklahoma,https://kickapoo.nsopw.gov/,true,true,1,6,2026-12-20T06:08:26.096Z,
-tribes,Lower Elwha Klallam Tribe,tribe:lower-elwha-klallam-tribe,https://elwha.nsopw.gov/,true,true,1,2,2026-12-19T08:06:52.130Z,
-tribes,Lummi Nation,tribe:lummi-nation,https://lummi.nsopw.gov/,true,true,1,45,2026-12-19T08:14:32.007Z,
-tribes,Makah Indian Tribe,tribe:makah-indian-tribe,https://makah.nsopw.gov/,true,true,1,11,2026-12-19T08:12:36.505Z,
+tribes,Lower Elwha Klallam Tribe,tribe:lower-elwha-klallam-tribe,https://elwha.nsopw.gov/,true,true,1,2,2026-12-20T06:22:57.131Z,
+tribes,Lummi Nation,tribe:lummi-nation,https://lummi.nsopw.gov/,true,true,1,45,2026-12-20T06:20:46.058Z,
+tribes,Makah Indian Tribe,tribe:makah-indian-tribe,https://makah.nsopw.gov/,true,true,1,11,2026-12-20T06:15:25.888Z,
 tribes,Mashantucket Pequot Tribal Nation,tribe:mashantucket-pequot-tribal-nation,https://mptn.nsopw.gov/,true,true,1,2,2026-12-20T06:12:31.434Z,
-tribes,Menominee Indian Tribe of Wisconsin,tribe:menominee-indian-tribe-of-wisconsin,http://metp.menominee-nsn.gov/SORN/Disclaimer.aspx,true,true,1,55,2026-12-19T08:14:50.894Z,
-tribes,Mescalero Apache Tribe,tribe:mescalero-apache-tribe,https://mescaleroapache.nsopw.gov/,true,true,1,22,2026-12-19T08:14:14.094Z,
-tribes,Metlakatla Indian Community,tribe:metlakatla-indian-community,https://metlakatla.nsopw.gov/,true,true,1,7,2026-12-19T08:06:49.145Z,
+tribes,Menominee Indian Tribe of Wisconsin,tribe:menominee-indian-tribe-of-wisconsin,http://metp.menominee-nsn.gov/SORN/Disclaimer.aspx,true,true,1,55,2026-12-20T06:18:57.949Z,
+tribes,Mescalero Apache Tribe,tribe:mescalero-apache-tribe,https://mescaleroapache.nsopw.gov/,true,true,1,22,2026-12-20T06:22:22.113Z,
+tribes,Metlakatla Indian Community,tribe:metlakatla-indian-community,https://metlakatla.nsopw.gov/,true,true,1,7,2026-12-20T06:15:37.433Z,
 tribes,Miami Tribe of Oklahoma,tribe:miami-tribe-of-oklahoma,https://miamination.nsopw.gov/,true,true,1,1,2026-12-20T06:09:41.803Z,
-tribes,Mississippi Band of Choctaw Indians,tribe:mississippi-band-of-choctaw-indians,https://choctaw.nsopw.gov/,true,true,1,78,2026-12-19T08:15:48.450Z,
-tribes,Muscogee (Creek) Nation,tribe:muscogee-creek-nation,https://muscogee.nsopw.gov/,true,true,1,1108,2026-12-19T08:17:22.420Z,
-tribes,Navajo Nation,tribe:navajo-nation,https://navajo.nsopw.gov/,true,true,1,729,2026-12-19T08:14:53.070Z,
-tribes,Nez Perce Tribe,tribe:nez-perce-tribe,https://nezperce.nsopw.gov/,true,true,1,89,2026-12-19T08:16:33.122Z,
-tribes,Nisqually Indian Tribe,tribe:nisqually-indian-tribe,https://nisqually.nsopw.gov/,true,true,1,6,2026-12-19T08:07:39.886Z,
-tribes,Nooksack Indian Tribe,tribe:nooksack-indian-tribe,https://nooksack.nsopw.gov/,true,true,1,3,2026-12-19T08:08:44.293Z,
-tribes,Northern Arapaho Tribe of the Wind River Reservation,tribe:northern-arapaho-tribe-of-the-wind-river-reservation,https://northernarapaho.nsopw.gov/,true,true,1,53,2026-12-19T08:15:18.787Z,
-tribes,Northern Cheyenne Tribe,tribe:northern-cheyenne-tribe,https://northerncheyenne.nsopw.gov/,true,true,1,29,2026-12-19T08:14:36.653Z,
-tribes,Oglala Sioux Tribe,tribe:oglala-sioux-tribe,https://oglala.nsopw.gov/,true,true,1,121,2026-12-19T08:10:46.490Z,
-tribes,Ohkay Owingeh Tribe,tribe:ohkay-owingeh-tribe,https://ohkayowingeh.nsopw.gov/,true,true,1,3,2026-12-19T08:13:16.607Z,
-tribes,Omaha Nation,tribe:omaha-nation,https://omaha.nsopw.gov/,true,true,1,28,2026-12-19T08:13:53.070Z,
+tribes,Mississippi Band of Choctaw Indians,tribe:mississippi-band-of-choctaw-indians,https://choctaw.nsopw.gov/,true,true,1,78,2026-12-20T06:20:19.517Z,
+tribes,Muscogee (Creek) Nation,tribe:muscogee-creek-nation,https://muscogee.nsopw.gov/,true,true,1,1108,2026-12-20T06:22:14.957Z,
+tribes,Navajo Nation,tribe:navajo-nation,https://navajo.nsopw.gov/,true,true,1,729,2026-12-20T06:22:53.873Z,
+tribes,Nez Perce Tribe,tribe:nez-perce-tribe,https://nezperce.nsopw.gov/,true,true,1,89,2026-12-20T06:20:27.080Z,
+tribes,Nisqually Indian Tribe,tribe:nisqually-indian-tribe,https://nisqually.nsopw.gov/,true,true,1,6,2026-12-20T06:22:21.760Z,
+tribes,Nooksack Indian Tribe,tribe:nooksack-indian-tribe,https://nooksack.nsopw.gov/,true,true,1,3,2026-12-20T06:15:32.312Z,
+tribes,Northern Arapaho Tribe of the Wind River Reservation,tribe:northern-arapaho-tribe-of-the-wind-river-reservation,https://northernarapaho.nsopw.gov/,true,true,1,53,2026-12-20T06:23:02.330Z,
+tribes,Northern Cheyenne Tribe,tribe:northern-cheyenne-tribe,https://northerncheyenne.nsopw.gov/,true,true,1,29,2026-12-20T06:23:22.133Z,
+tribes,Oglala Sioux Tribe,tribe:oglala-sioux-tribe,https://oglala.nsopw.gov/,true,true,1,121,2026-12-20T06:20:16.597Z,
+tribes,Ohkay Owingeh Tribe,tribe:ohkay-owingeh-tribe,https://ohkayowingeh.nsopw.gov/,true,true,1,3,2026-12-20T06:18:53.034Z,
+tribes,Omaha Nation,tribe:omaha-nation,https://omaha.nsopw.gov/,true,true,1,28,2026-12-20T06:22:03.721Z,
 tribes,Osage Nation,tribe:osage-nation,https://osage.nsopw.gov/,true,true,1,1,2026-12-20T06:07:44.872Z,
 tribes,Otoe-Missouria Tribe,tribe:otoe-missouria-tribe,https://omtribe.nsopw.gov/,true,true,1,1,2026-12-20T06:10:27.253Z,
 tribes,Pascua Yaqui Tribe,tribe:pascua-yaqui-tribe,https://pascuayaqui.nsopw.gov/,true,true,1,13,2026-12-20T06:10:03.489Z,
-tribes,Pawnee Nation of Oklahoma,tribe:pawnee-nation-of-oklahoma,https://pawneenation.nsopw.gov/,true,true,1,1,2026-12-19T08:07:00.315Z,
+tribes,Pawnee Nation of Oklahoma,tribe:pawnee-nation-of-oklahoma,https://pawneenation.nsopw.gov/,true,true,1,1,2026-12-20T06:19:20.721Z,
 tribes,Prairie Band Potawatomi Nation,tribe:prairie-band-potawatomi-nation,https://pbpnation.nsopw.gov/,true,true,1,11,2026-12-20T06:07:28.337Z,
 tribes,Pueblo of Acoma,tribe:pueblo-of-acoma,https://puebloofacoma.nsopw.gov/,true,true,1,23,2026-12-20T06:08:59.872Z,
 tribes,Pueblo of Isleta,tribe:pueblo-of-isleta,https://isleta.nsopw.gov/,true,true,1,6,2026-12-20T06:09:38.774Z,
-tribes,Pueblo of Jemez,tribe:pueblo-of-jemez,https://jemez.nsopw.gov/,true,true,1,6,2026-12-19T08:12:29.758Z,
-tribes,Pueblo of Laguna,tribe:pueblo-of-laguna,https://laguna.nsopw.gov/,true,true,1,30,2026-12-19T08:16:46.936Z,
+tribes,Pueblo of Jemez,tribe:pueblo-of-jemez,https://jemez.nsopw.gov/,true,true,1,6,2026-12-20T06:15:51.985Z,
+tribes,Pueblo of Laguna,tribe:pueblo-of-laguna,https://laguna.nsopw.gov/,true,true,1,30,2026-12-20T06:21:39.065Z,
 tribes,Pueblo of Santa Ana,tribe:pueblo-of-santa-ana,https://santaana.nsopw.gov/,true,true,1,1,2026-12-20T06:10:34.420Z,
-tribes,Pueblo of Zuni,tribe:pueblo-of-zuni,https://zuni.nsopw.gov/,true,true,1,25,2026-12-19T08:13:34.983Z,
-tribes,Puyallup Tribe of Indians,tribe:puyallup-tribe-of-indians,https://puyallup-tribe.nsopw.gov/,true,true,1,4,2026-12-19T08:05:12.631Z,
+tribes,Pueblo of Zuni,tribe:pueblo-of-zuni,https://zuni.nsopw.gov/,true,true,1,25,2026-12-20T06:22:09.929Z,
+tribes,Puyallup Tribe of Indians,tribe:puyallup-tribe-of-indians,https://puyallup-tribe.nsopw.gov/,true,true,1,4,2026-12-20T06:18:31.949Z,
 tribes,Pyramid Lake Paiute Tribe of Nevada,tribe:pyramid-lake-paiute-tribe-of-nevada,https://plpt.nsopw.gov/,true,true,1,3,2026-12-20T06:08:39.596Z,
 tribes,Quapaw Tribe of Oklahoma,tribe:quapaw-tribe-of-oklahoma,https://quapaw.nsopw.gov/,true,true,1,20,2026-12-20T06:11:00.545Z,
 tribes,Quinault Indian Nation,tribe:quinault-indian-nation,https://quinault.nsopw.gov/,true,true,1,10,2026-12-20T06:09:24.720Z,
-tribes,Red Lake Band of Chippewa Indians,tribe:red-lake-band-of-chippewa-indians,https://redlake.nsopw.gov/,true,true,1,63,2026-12-19T08:16:12.261Z,
-tribes,Reno-Sparks Indian Colony,tribe:reno-sparks-indian-colony,https://rsic.nsopw.gov/,true,true,1,2,2026-12-19T08:08:29.720Z,
-tribes,Rosebud Sioux Tribe,tribe:rosebud-sioux-tribe,https://rosebud.nsopw.gov/,true,true,1,124,2026-12-19T08:15:50.755Z,
-tribes,Sac and Fox Tribe of the Mississippi in Iowa (Meskwaki Nation),tribe:sac-and-fox-tribe-of-the-mississippi-in-iowa-meskwaki-nation,https://meskwaki.nsopw.gov/,true,true,1,6,2026-12-19T08:15:11.521Z,
+tribes,Red Lake Band of Chippewa Indians,tribe:red-lake-band-of-chippewa-indians,https://redlake.nsopw.gov/,true,true,1,63,2026-12-20T06:23:31.245Z,
+tribes,Reno-Sparks Indian Colony,tribe:reno-sparks-indian-colony,https://rsic.nsopw.gov/,true,true,1,2,2026-12-20T06:14:55.495Z,
+tribes,Rosebud Sioux Tribe,tribe:rosebud-sioux-tribe,https://rosebud.nsopw.gov/,true,true,1,124,2026-12-20T06:20:11.600Z,
+tribes,Sac and Fox Tribe of the Mississippi in Iowa (Meskwaki Nation),tribe:sac-and-fox-tribe-of-the-mississippi-in-iowa-meskwaki-nation,https://meskwaki.nsopw.gov/,true,true,1,6,2026-12-20T06:20:55.252Z,
 tribes,Salt River Pima-Maricopa Indian Community,tribe:salt-river-pima-maricopa-indian-community,https://srpmic.nsopw.gov/,true,true,1,29,2026-12-20T06:11:25.351Z,
-tribes,San Carlos Apache Tribe,tribe:san-carlos-apache-tribe,https://scat.nsopw.gov/,true,true,1,47,2026-12-19T08:16:21.052Z,
-tribes,Sault Sainte Marie Tribe of Chippewa Indians of Michigan,tribe:sault-sainte-marie-tribe-of-chippewa-indians-of-michigan,https://saulttribe.nsopw.gov/,true,true,1,5,2026-12-19T08:16:26.174Z,
-tribes,Seminole Nation of Oklahoma,tribe:seminole-nation-of-oklahoma,https://seminolenation.nsopw.gov/,true,true,1,40,2026-12-19T08:14:32.686Z,
+tribes,San Carlos Apache Tribe,tribe:san-carlos-apache-tribe,https://scat.nsopw.gov/,true,true,1,47,2026-12-20T06:23:40.360Z,
+tribes,Sault Sainte Marie Tribe of Chippewa Indians of Michigan,tribe:sault-sainte-marie-tribe-of-chippewa-indians-of-michigan,https://saulttribe.nsopw.gov/,true,true,1,5,2026-12-20T06:20:55.403Z,
+tribes,Seminole Nation of Oklahoma,tribe:seminole-nation-of-oklahoma,https://seminolenation.nsopw.gov/,true,true,1,40,2026-12-20T06:21:16.249Z,
 tribes,Shoshone-Bannock Tribes,tribe:shoshone-bannock-tribes,https://sbtribes.nsopw.gov/,true,true,1,35,2026-12-20T06:10:18.224Z,
 tribes,Shoshone-Paiute Tribes,tribe:shoshone-paiute-tribes,https://shoshonepaiute.nsopw.gov/,true,true,1,6,2026-12-20T06:12:11.391Z,
-tribes,Sisseton Wahpeton Oyate,tribe:sisseton-wahpeton-oyate,https://swo.nsopw.gov/,true,true,1,18,2026-12-19T08:11:59.930Z,
-tribes,Spirit Lake Nation,tribe:spirit-lake-nation,https://spiritlake.nsopw.gov/,true,true,1,30,2026-12-19T08:15:02.825Z,
-tribes,Spokane Tribe of Indians,tribe:spokane-tribe-of-indians,https://spokanetribe.nsopw.gov/,true,true,1,11,2026-12-19T08:10:04.464Z,
-tribes,Standing Rock Sioux Tribe,tribe:standing-rock-sioux-tribe,https://srst.nsopw.gov/,true,true,1,54,2026-12-19T08:15:29.612Z,
+tribes,Sisseton Wahpeton Oyate,tribe:sisseton-wahpeton-oyate,https://swo.nsopw.gov/,true,true,1,18,2026-12-20T06:22:22.489Z,
+tribes,Spirit Lake Nation,tribe:spirit-lake-nation,https://spiritlake.nsopw.gov/,true,true,1,30,2026-12-20T06:21:28.174Z,
+tribes,Spokane Tribe of Indians,tribe:spokane-tribe-of-indians,https://spokanetribe.nsopw.gov/,true,true,1,11,2026-12-20T06:22:19.289Z,
+tribes,Standing Rock Sioux Tribe,tribe:standing-rock-sioux-tribe,https://srst.nsopw.gov/,true,true,1,54,2026-12-20T06:19:53.098Z,
 tribes,Three Affiliated Tribes,tribe:three-affiliated-tribes,https://mhanation.nsopw.gov/,true,true,1,25,2026-12-20T06:09:46.098Z,
-tribes,Tohono O'odham Nation,tribe:tohono-o-odham-nation,https://tonation.nsopw.gov/,true,true,1,258,2026-12-19T08:16:17.397Z,
+tribes,Tohono O'odham Nation,tribe:tohono-o-odham-nation,https://tonation.nsopw.gov/,true,true,1,258,2026-12-20T06:22:29.429Z,
 tribes,Tonto Apache Tribe,tribe:tonto-apache-tribe,https://tontoapache.nsopw.gov/,true,true,1,1,2026-12-20T06:07:23.095Z,
-tribes,Tulalip Tribes,tribe:tulalip-tribes,https://tulalip.nsopw.gov/,true,true,1,24,2026-12-19T08:14:44.599Z,
-tribes,Turtle Mountain Band of Chippewa Indians,tribe:turtle-mountain-band-of-chippewa-indians,https://tmbci.nsopw.gov/,true,true,1,36,2026-12-19T08:16:15.812Z,
+tribes,Tulalip Tribes,tribe:tulalip-tribes,https://tulalip.nsopw.gov/,true,true,1,24,2026-12-20T06:22:09.630Z,
+tribes,Turtle Mountain Band of Chippewa Indians,tribe:turtle-mountain-band-of-chippewa-indians,https://tmbci.nsopw.gov/,true,true,1,36,2026-12-20T06:20:30.152Z,
 tribes,United Keetoowah Band of Cherokee Indians,tribe:united-keetoowah-band-of-cherokee-indians,https://unitedkeetoowahband.nsopw.gov/,true,true,1,8,2026-12-20T06:10:19.506Z,
-tribes,Ute Indian Tribe,tribe:ute-indian-tribe,https://utetribe.nsopw.gov/,true,true,1,25,2026-12-19T08:12:43.217Z,
+tribes,Ute Indian Tribe,tribe:ute-indian-tribe,https://utetribe.nsopw.gov/,true,true,1,25,2026-12-20T06:19:57.801Z,
 tribes,Washoe Tribe of Nevada and California,tribe:washoe-tribe-of-nevada-and-california,https://washoetribe.nsopw.gov/,true,true,1,5,2026-12-20T06:09:17.907Z,
-tribes,White Mountain Apache Tribe,tribe:white-mountain-apache-tribe,https://wmat.nsopw.gov/,true,true,1,59,2026-12-19T08:14:26.328Z,
-tribes,Winnebago Tribe of Nebraska,tribe:winnebago-tribe-of-nebraska,https://winnebagotribe.nsopw.gov/,true,true,1,24,2026-12-19T08:15:55.446Z,
-tribes,Yankton Sioux Tribe,tribe:yankton-sioux-tribe,https://yankton.nsopw.gov/,true,true,1,10,2026-12-19T08:13:42.470Z,
+tribes,White Mountain Apache Tribe,tribe:white-mountain-apache-tribe,https://wmat.nsopw.gov/,true,true,1,59,2026-12-20T06:22:38.628Z,
+tribes,Winnebago Tribe of Nebraska,tribe:winnebago-tribe-of-nebraska,https://winnebagotribe.nsopw.gov/,true,true,1,24,2026-12-20T06:19:03.317Z,
+tribes,Yankton Sioux Tribe,tribe:yankton-sioux-tribe,https://yankton.nsopw.gov/,true,true,1,10,2026-12-20T06:17:25.466Z,
 tribes,Yavapai-Apache Nation,tribe:yavapai-apache-nation,https://yavapaiapache.nsopw.gov/,true,true,1,8,2026-12-20T06:07:57.677Z,
 tribes,Yavapai-Prescott Indian Tribe,tribe:yavapai-prescott-indian-tribe,https://ypit.nsopw.gov/,true,true,1,0,2026-12-20T06:13:36.020Z,
